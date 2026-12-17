@@ -1,6 +1,6 @@
-# Design
-VYNZA UI/UX Design System &amp; Assets
-# 🎨 VYNZA Design
+# VYNZA Design
+
+[Midnight Violet](MIDNIGHT.md) memuat warna, tipografi, komponen dan perilaku responsif WebApp.
 
 **The official brand identity, UI/UX resources, and design system for VYNZA.**
 
@@ -15,13 +15,13 @@ Create a consistent, recognizable, and enjoyable visual experience across all VY
 - [ ] Brand identity
 - [ ] Logo and logo variations
 - [ ] Brand guidelines
-- [ ] Color palette
-- [ ] Typography
-- [ ] Iconography
-- [ ] UI components
-- [ ] Design system
+- [x] Color palette
+- [x] Typography
+- [x] Iconography
+- [x] UI components
+- [x] Design system
 - [ ] AndroidApp UI/UX
-- [ ] WebApp UI/UX
+- [x] WebApp UI/UX
 - [ ] AdminDashboard UI/UX
 - [ ] Illustrations and visual assets
 
